@@ -1,0 +1,10 @@
+tutoring/
+
+# Vim swap/backup files
+*.swp
+*.swo
+*.swp.*
+*~
+
+# macOS
+.DS_Store
