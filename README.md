@@ -7,3 +7,5 @@
 - **Hobby:** Playing sports, listening to music, and watching movies
 - **Interests:** Artificial Intelligence (AI), Cyber Security, and Software Engineering
 - **Goal for this course:** To gain knowledge and experience from the teacher
+
+........
